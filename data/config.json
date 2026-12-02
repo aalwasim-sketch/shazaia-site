@@ -1,0 +1,13 @@
+{
+  "name": "شظايا",
+  "tagline": "سفر وسياحة وفيديوهات من رحلاتي",
+  "designer": "اسامه باعبيد",
+  "version": "1.0.0",
+  "channelId": "UCFq4ggQcaFGz52tdNdSkLFA",
+  "channelUrl": "https://www.youtube.com/@osamahms",
+  "queries": [
+    { "topic": "المالديف", "q": "المالديف سياحة" },
+    { "topic": "سريلانكا", "q": "سريلانكا سياحة" },
+    { "topic": "نصائح سفر", "q": "نصائح سفر وسياحة" }
+  ]
+}
