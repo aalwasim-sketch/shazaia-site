@@ -1,0 +1,4 @@
+/data/*
+  Access-Control-Allow-Origin: *
+/widget.js
+  Access-Control-Allow-Origin: *
