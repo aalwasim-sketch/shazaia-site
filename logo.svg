@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" role="img" aria-label="الشايب">
+  <g fill="none" stroke="#C9962E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 62 Q110 8 210 40" stroke-dasharray="2 6"/>
+    <path d="M196 34 l14 6 -14 6 3 -6z"/>
+  </g>
+  <text x="110" y="62" text-anchor="middle" font-family="Tajawal, serif" font-size="34" font-weight="700" fill="#C9962E">الشايب</text>
+</svg>
